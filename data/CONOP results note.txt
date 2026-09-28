@@ -1,0 +1,3 @@
+Note that the computational result of CONOP is a probabilistic outcome aimed at minimizing the adjustments to species ranges required to resolve stratigraphic correlation conflicts. The resulting species ranges represent theoretically optimal values and may not necessarily correspond exactly to the precise ranges observed in fieldwork.
+The CONOP calculation file automatically truncates species names to reduce memory usage, but the simplified genus and species names can still be uniquely mapped back to their original, full taxonomic names.
+the penalty of the final results is 124352
